@@ -1,0 +1,4 @@
+{
+  "weather": {"module": "mcp_servers.weather_server", "tool": "get_weather"},
+  "news": {"module": "mcp_servers.news_server", "tool": "search_news"}
+}
